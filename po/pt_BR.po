@@ -24,16 +24,16 @@
 # Fábio Nogueira <deb-user-ba@ubuntu.com>, 2013.
 # Enrico Nicoletto <liverig@gmail.com>, 2014, 2020.
 # Rafael Fontenelle <rafaelff@gnome.org>, 2014-2026.
-# Juliano de Souza Camargo <julianosc@pm.me>, 2025-2026.
 # Álvaro Burns <(null)>, 2025-2026.
+# Juliano de Souza Camargo <julianosc@pm.me>, 2025-2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: quadrapassel\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/quadrapassel/issues/\n"
-"POT-Creation-Date: 2026-11-10 00:39+0000\n"
-"PO-Revision-Date: 2026-11-14 18:05-0300\n"
-"Last-Translator: Álvaro Burns <\n"
+"POT-Creation-Date: 2026-11-27 16:58+0000\n"
+"PO-Revision-Date: 2026-11-30 10:10-0300\n"
+"Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
@@ -51,7 +51,7 @@ msgstr ""
 
 #: data/org.gnome.Quadrapassel.desktop.in.in:2
 #: data/org.gnome.Quadrapassel.metainfo.xml.in.in:8 src/quadrapassel.vala:141
-#: src/quadrapassel.vala:1119
+#: src/quadrapassel.vala:1088 src/window.blp:35
 msgid "Quadrapassel"
 msgstr "Quadrapassel"
 
@@ -115,87 +115,79 @@ msgstr "Imagem para usar para desenhar os blocos"
 msgid "Image to use for drawing blocks."
 msgstr "Imagem para usar para desenhar os blocos."
 
-#: data/org.gnome.Quadrapassel.gschema.xml:15
-msgid "The theme used for rendering the blocks"
-msgstr "O tema usado para desenhar os blocos"
-
-#: data/org.gnome.Quadrapassel.gschema.xml:16
-msgid "The name of the theme used for rendering the blocks and the background."
-msgstr "O nome do tema usado para desenhar os blocos e o plano de fundo."
-
-#: data/org.gnome.Quadrapassel.gschema.xml:20
+#: data/org.gnome.Quadrapassel.gschema.xml:10
 msgid "Whether to show where the moving block will land"
 msgstr "Mostrar onde o bloco móvel irá cair"
 
-#: data/org.gnome.Quadrapassel.gschema.xml:21
+#: data/org.gnome.Quadrapassel.gschema.xml:11
 msgid "Whether to show where the moving block will land."
 msgstr "Mostrar onde o bloco móvel irá cair."
 
-#: data/org.gnome.Quadrapassel.gschema.xml:25
+#: data/org.gnome.Quadrapassel.gschema.xml:15
 msgid "Whether to rotate counter clock wise"
 msgstr "Girar no sentido anti-horário"
 
-#: data/org.gnome.Quadrapassel.gschema.xml:26
+#: data/org.gnome.Quadrapassel.gschema.xml:16
 msgid "Whether to rotate counter clock wise."
 msgstr "Gira ou não no sentido anti-horário."
 
-#: data/org.gnome.Quadrapassel.gschema.xml:31
+#: data/org.gnome.Quadrapassel.gschema.xml:21
 msgid "The difficulty of the game"
 msgstr "A dificuldade do jogo"
 
-#: data/org.gnome.Quadrapassel.gschema.xml:32
+#: data/org.gnome.Quadrapassel.gschema.xml:22
 msgid "How difficult the game is, 0 is a normal difficulty."
 msgstr "O quão difícil o jogo é, 0 é a dificuldade normal."
 
-#: data/org.gnome.Quadrapassel.gschema.xml:36
+#: data/org.gnome.Quadrapassel.gschema.xml:26
 msgid "Whether to use the custom seed"
 msgstr "Se deve usar uma semente personalizada"
 
-#: data/org.gnome.Quadrapassel.gschema.xml:37
+#: data/org.gnome.Quadrapassel.gschema.xml:27
 msgid "Whether to use the custom seed."
 msgstr "Se deve usar uma semente personalizada."
 
-#: data/org.gnome.Quadrapassel.gschema.xml:41
+#: data/org.gnome.Quadrapassel.gschema.xml:31
 msgid "The seed used for the game"
 msgstr "A semente usada para o jogo"
 
-#: data/org.gnome.Quadrapassel.gschema.xml:42
+#: data/org.gnome.Quadrapassel.gschema.xml:32
 msgid "Used to determine which blocks are given in a game."
 msgstr "Usada para determinar quais blocos são dados num jugo."
 
-#: data/org.gnome.Quadrapassel.gschema.xml:46
+#: data/org.gnome.Quadrapassel.gschema.xml:36
 msgid "Whether to play sounds"
 msgstr "Reproduzir sons"
 
-#: data/org.gnome.Quadrapassel.gschema.xml:47
+#: data/org.gnome.Quadrapassel.gschema.xml:37
 msgid "Whether to play sounds."
 msgstr "Reproduzir sons."
 
-#: data/org.gnome.Quadrapassel.gschema.xml:51
+#: data/org.gnome.Quadrapassel.gschema.xml:41
 msgid "Whether to pick blocks that are hard to place"
 msgstr "Escolher blocos que são difíceis de colocar"
 
-#: data/org.gnome.Quadrapassel.gschema.xml:52
+#: data/org.gnome.Quadrapassel.gschema.xml:42
 msgid "Whether to pick blocks that are hard to place."
 msgstr "Escolher blocos que são difíceis de colocar."
 
-#: data/org.gnome.Quadrapassel.gschema.xml:56
+#: data/org.gnome.Quadrapassel.gschema.xml:46
 msgid "Width of the window in pixels"
 msgstr "A largura da janela em pixels"
 
-#: data/org.gnome.Quadrapassel.gschema.xml:60
+#: data/org.gnome.Quadrapassel.gschema.xml:50
 msgid "Height of the window in pixels"
 msgstr "A altura da janela em pixels"
 
-#: data/org.gnome.Quadrapassel.gschema.xml:64
+#: data/org.gnome.Quadrapassel.gschema.xml:54
 msgid "true if the window is maximized"
 msgstr "verdadeiro se a janela estiver maximizada"
 
-#: src/game-view.vala:439
+#: src/game-view.vala:422
 msgid "Paused"
 msgstr "Pausado"
 
-#: src/game-view.vala:446
+#: src/game-view.vala:429
 msgid "Game Over"
 msgstr "Fim do jogo"
 
@@ -348,7 +340,7 @@ msgctxt "shortcut window"
 msgid "Hold the active piece"
 msgstr "Retém a peça ativa"
 
-#: src/quadrapassel.vala:55
+#: src/quadrapassel.vala:55 src/window.blp:85
 msgid "Next"
 msgstr "Próximo"
 
@@ -357,7 +349,7 @@ msgstr "Próximo"
 msgid "Hold"
 msgstr "Retida"
 
-#: src/quadrapassel.vala:212
+#: src/quadrapassel.vala:211
 msgid "Game View"
 msgstr "Visualização do jogo"
 
@@ -366,27 +358,23 @@ msgstr "Visualização do jogo"
 msgid "Difficulty"
 msgstr "Dificuldade"
 
-#: src/quadrapassel.vala:400
+#: src/quadrapassel.vala:410
 msgid "Preferences"
 msgstr "Preferências"
 
-#: src/quadrapassel.vala:403
-msgid "Appearance"
-msgstr "Aparência"
-
-#: src/quadrapassel.vala:442
+#: src/quadrapassel.vala:413
 msgid "Game"
 msgstr "Jogo"
 
-#: src/quadrapassel.vala:446
+#: src/quadrapassel.vala:417
 msgid "Game Difficulty"
 msgstr "Dificuldade do jogo"
 
-#: src/quadrapassel.vala:447
+#: src/quadrapassel.vala:418
 msgid "Change how difficult the game is"
 msgstr "Mude o quão difícil o jogo é"
 
-#: src/quadrapassel.vala:449
+#: src/quadrapassel.vala:420
 msgid ""
 "The Difficulty affects the level you start at and how many rows are pre-"
 "filled."
@@ -394,39 +382,39 @@ msgstr ""
 "A dificuldade afeta o nível em que você inicia e quantas linhas são pré-"
 "preenchidas."
 
-#: src/quadrapassel.vala:456
+#: src/quadrapassel.vala:427
 msgid "_Difficulty"
 msgstr "_Dificuldade"
 
-#: src/quadrapassel.vala:464
+#: src/quadrapassel.vala:435
 msgid "Choose difficult _blocks"
 msgstr "Escolher _blocos difíceis"
 
-#: src/quadrapassel.vala:473
+#: src/quadrapassel.vala:444
 msgid "In-Game"
 msgstr "No jogo"
 
-#: src/quadrapassel.vala:474
+#: src/quadrapassel.vala:445
 msgid "Change the experience of playing a game"
 msgstr "Mude a experiência de jogar um jogo"
 
-#: src/quadrapassel.vala:477
+#: src/quadrapassel.vala:448
 msgid "_Enable sounds"
 msgstr "_Habilitar sons"
 
-#: src/quadrapassel.vala:489
+#: src/quadrapassel.vala:460
 msgid "_Rotate blocks counterclockwise"
 msgstr "_Girar blocos no sentido anti-horário"
 
-#: src/quadrapassel.vala:496
+#: src/quadrapassel.vala:467
 msgid "Show _where the block will land"
 msgstr "Mostrar _onde o bloco vai cair"
 
-#: src/quadrapassel.vala:507
+#: src/quadrapassel.vala:478
 msgid "Game _seed"
 msgstr "_Semente de jogo"
 
-#: src/quadrapassel.vala:513
+#: src/quadrapassel.vala:484
 msgid ""
 "The seed is used to determine which blocks you get. While a seed is set, the "
 "game will be the same every time."
@@ -434,39 +422,45 @@ msgstr ""
 "A semente é usada para determinar quais blocos você obtém. Quando uma "
 "semente é definida, o jogo será sempre o mesmo."
 
-#: src/quadrapassel.vala:517
+#: src/quadrapassel.vala:488
 msgid "_Use a custom seed for the game"
 msgstr "_Usar uma semente personalizada para o jogo"
 
-#: src/quadrapassel.vala:942
+#: src/quadrapassel.vala:902
 msgid "Unpause the game"
 msgstr "Resume o jogo"
 
-#: src/quadrapassel.vala:948
+#: src/quadrapassel.vala:908
 msgid "Pause the game"
 msgstr "Pausa o jogo"
 
-#: src/quadrapassel.vala:981
+#: src/quadrapassel.vala:941 src/window.blp:95
 msgid "Rows"
 msgstr "Linhas"
 
-#: src/quadrapassel.vala:981
+#: src/quadrapassel.vala:941 src/window.blp:100
 msgid "Level"
 msgstr "Nível"
 
-#: src/quadrapassel.vala:989
+#: src/quadrapassel.vala:949
 msgid "Start the game"
 msgstr "Inicia o jogo"
 
-#: src/quadrapassel.vala:1018
+#: src/quadrapassel.vala:978
 msgid "Old Scores"
 msgstr "Pontuações anteriores"
 
-#: src/quadrapassel.vala:1026
+#: src/quadrapassel.vala:986
 msgid "Difficult"
 msgstr "Difícil"
 
-#: src/quadrapassel.vala:1123
+#. Translators: %'ld is replaced with a localized number, k is an abbreviation for a thousand in English locales
+#: src/quadrapassel.vala:1040
+#, c-format
+msgid "%'ldk"
+msgstr "%'ldk"
+
+#: src/quadrapassel.vala:1092
 msgid ""
 "A classic game where you rotate blocks to make complete rows, but don't pile "
 "your blocks too high or it's game over!"
@@ -474,7 +468,7 @@ msgstr ""
 "Um jogo clássico onde você gira blocos para fazer linhas completas, mas não "
 "empilhe seus blocos muito alto ou é o fim do jogo!"
 
-#: src/quadrapassel.vala:1126
+#: src/quadrapassel.vala:1095
 msgid "translator-credits"
 msgstr ""
 "Sandro Nunes Henrique <sandro@conectiva.com.br>\n"
@@ -493,6 +487,48 @@ msgstr ""
 "Rodrigo Padula de Oliveira <contato@rodrigopadula.com>\n"
 "Rafael Fontenelle <rafaelff@gnome.org>\n"
 "Juliano de Souza Camargo <julianosc@pm.me>"
+
+#: src/window.blp:7
+msgid "_Scores"
+msgstr "_Pontuações"
+
+#: src/window.blp:12
+msgid "_Preferences"
+msgstr "_Preferências"
+
+#: src/window.blp:18
+msgid "_Keyboard Shortcuts"
+msgstr "A_talhos de teclado"
+
+#: src/window.blp:23
+msgid "Game _Rules"
+msgstr "_Regras do jogo"
+
+#: src/window.blp:28
+msgid "_About Quadrapassel"
+msgstr "_Sobre o Quadrapassel"
+
+#: src/window.blp:54 src/window.blp:69
+msgid "Start a new game"
+msgstr "Inicia um novo jogo"
+
+#: src/window.blp:61
+msgid "Main Menu"
+msgstr "Menu principal"
+
+#: src/window.blp:90
+msgid "Score"
+msgstr "Pontuação"
+
+#~ msgid "The theme used for rendering the blocks"
+#~ msgstr "O tema usado para desenhar os blocos"
+
+#~ msgid ""
+#~ "The name of the theme used for rendering the blocks and the background."
+#~ msgstr "O nome do tema usado para desenhar os blocos e o plano de fundo."
+
+#~ msgid "Appearance"
+#~ msgstr "Aparência"
 
 #~ msgid "Whether to preview the next block"
 #~ msgstr "Visualizar ou não o bloco seguinte"
@@ -515,30 +551,6 @@ msgstr ""
 #~ msgctxt "game rules"
 #~ msgid "You can also adjust the difficulty"
 #~ msgstr "Você pode também mudar a dificuldade"
-
-#~ msgid "Start a new game"
-#~ msgstr "Inicia um novo jogo"
-
-#~ msgid "_Scores"
-#~ msgstr "_Pontuações"
-
-#~ msgid "_Preferences"
-#~ msgstr "_Preferências"
-
-#~ msgid "_Keyboard Shortcuts"
-#~ msgstr "A_talhos de teclado"
-
-#~ msgid "Game _Rules"
-#~ msgstr "_Regras do jogo"
-
-#~ msgid "_About Quadrapassel"
-#~ msgstr "_Sobre o Quadrapassel"
-
-#~ msgid "Main Menu"
-#~ msgstr "Menu principal"
-
-#~ msgid "Score"
-#~ msgstr "Pontuação"
 
 #~ msgid "_Preview next block"
 #~ msgstr "_Visualizar próximo bloco"
